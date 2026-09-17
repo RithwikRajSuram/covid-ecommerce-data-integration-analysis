@@ -1,4 +1,10 @@
 # COVID-19 and E-Commerce Data Integration Analysis using Python
+## 📊 Live Dashboard
+
+[**View the interactive dashboard →**](https://claude.ai/artifact/5sW5w5J1WuJfBDt99yz36p#covid)
+
+---
+
 
 ## Project Overview
 This project demonstrates how Python can be used to load, clean, transform, analyze, and export multiple datasets in a structured data analytics workflow. The project combines COVID-19 data, e-commerce sales data, and weather-related data to practice data integration, aggregation, normalization, visualization, and reusable data processing.
